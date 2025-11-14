@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Efecto Isla de Calor</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header" role="banner">
+      <div class="brand">
+        <!-- # img/icono.png → ícono del proyecto (círculo). Reemplazá img/icono.png con tu imagen 64x64 -->
+        <img src="img/icono.png" alt="Icono proyecto">
+        <h1>Efecto Isla de Calor</h1>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a href="causas.html">Causas</a>
+        <a href="soluciones.html">Soluciones</a>
+        <a href="ciudades-verdes.html">Ciudades Verdes</a>
+        <a href="plantas-sustratos.html">Plantas y Sustratos</a>
+        <a href="modelo-3d.html">Modelo 3D</a>
+        <a href="tomas-termicas.html">Tomas Térmicas</a>
+        <a href="cedes.html">CEDES</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card card fade" id="heroText">
+          <h2>Comprender y mitigar la isla de calor urbana</h2>
+          <p class="lead">
+            El efecto isla de calor urbano ocurre cuando las zonas construidas retienen más calor que
+            sus alrededores. Esto aumenta la demanda energética, afecta la salud y reduce la calidad del aire.
+            Este sitio presenta causas y soluciones prácticas aplicables en entornos urbanos y escolares.
+          </p>
+          <p class="lead" style="margin-top:12px;font-weight:600;color:var(--accent)">Explorá las secciones desde el menú superior.</p>
+        </div>
+
+        <aside class="icon-slot fade" id="heroImage">
+          <!-- # img/icono.png → ícono del proyecto (círculo). Mismo archivo que en el header -->
+          <img src="img/icono.png" alt="Icono proyecto">
+          <div style="color:var(--muted);font-size:13px">Proyecto CEDES Don Bosco</div>
+        </aside>
+      </section>
+
+      <section class="section card fade" style="margin-top:18px" id="summary">
+        <div class="section-title"><h3>Resumen del proyecto</h3></div>
+        <p>
+          Este proyecto demuestra cómo intervenciones como techos y muros verdes, árboles urbanos y materiales
+          de alta reflectancia pueden reducir la temperatura superficial en contextos urbanos.
+          Se combinan modelado 3D y registros térmicos para comparar escenarios con y sin mitigación.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <!-- # No cambies este texto a menos que quieras tus créditos -->
+      CEDES Don Bosco — Proyecto educativo sobre el efecto Isla de Calor
+    </footer>
+  </div>
+
+  <script>
+    // Light fade-in
+    window.addEventListener('load', ()=> {
+      document.querySelectorAll('.fade').forEach((el,i)=> setTimeout(()=> el.classList.add('in'), 120 + i*80));
+    });
+  </script>
+</body>
+</html>

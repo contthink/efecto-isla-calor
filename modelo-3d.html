@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modelo 3D — Efecto Isla de Calor</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="img/icono.png" alt="Icono proyecto">
+        <h1>Efecto Isla de Calor</h1>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="causas.html">Causas</a>
+        <a href="soluciones.html">Soluciones</a>
+        <a href="ciudades-verdes.html">Ciudades Verdes</a>
+        <a href="plantas-sustratos.html">Plantas y Sustratos</a>
+        <a href="modelo-3d.html">Modelo 3D</a>
+        <a href="tomas-termicas.html">Tomas Térmicas</a>
+        <a href="cedes.html">CEDES</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card fade">
+        <div class="section-title"><h3>Modelo 3D — Visualización</h3></div>
+        <p>Modelo digital de un edificio académico.</p>
+
+        <div class="grid three-col" style="margin-top:12px">
+          <div class="img-slot card">
+            <!-- # img/modelo1.png → modelo 3D: vista general (sin intervención) -->
+            <img src="img/modelo1.png" alt="Modelo 3D 1">
+          </div>
+          <div class="img-slot card">
+            <!-- # img/modelo2.png → modelo 3D: vista con techos verdes / muros -->
+            <img src="img/modelo2.png" alt="Modelo 3D 2">
+          </div>
+          <div class="img-slot card">
+            <!-- # img/modelo3.png → modelo 3D: comparación 3D / detalle -->
+            <img src="img/modelo3.png" alt="Modelo 3D 3">
+          </div>
+        </div>
+
+        <p style="margin-top:12px;color:var(--muted)">Descripción: modelo utilizado para mostrar la importancia de la arquitectura en está problemática.</p>
+      </section>
+    </main>
+
+    <footer class="footer">CEDES Don Bosco — Modelo 3D</footer>
+  </div>
+
+  <script>
+    window.addEventListener('load', ()=> document.querySelectorAll('.fade').forEach((el,i)=> setTimeout(()=> el.classList.add('in'), 80 + i*60)));
+  </script>
+</body>
+</html>

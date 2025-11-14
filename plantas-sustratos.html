@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plantas y Sustratos — Efecto Isla de Calor</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+
+    <header class="header">
+      <div class="brand">
+        <img src="img/icono.png" alt="Icono proyecto">
+        <h1>Efecto Isla de Calor</h1>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="causas.html">Causas</a>
+        <a href="soluciones.html">Soluciones</a>
+        <a href="ciudades-verdes.html">Ciudades Verdes</a>
+        <a href="plantas-sustratos.html">Plantas y Sustratos</a>
+        <a href="modelo-3d.html">Modelo 3D</a>
+        <a href="tomas-termicas.html">Tomas Térmicas</a>
+        <a href="cedes.html">CEDES</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card fade">
+        <div class="section-title"><h3>Plantas y sustratos recomendados</h3></div>
+
+        <p>Las siguientes especies y sustratos son ideales para techos verdes, muros vegetales y zonas urbanas.</p>
+
+        <div class="grid two-col" style="margin-top:12px">
+
+          <div class="card">
+            <h4>Plantas recomendadas</h4>
+            <ul>
+              <li>Sedum spp. — resistentes y de bajo riego.</li>
+              <li>Vernonia elliptica — excelente para muros verdes.</li>
+              <li>Bougainvillea spectabilis — trepadora resistente al sol.</li>
+              <li>Lavandula angustifolia — aromática y resistente.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h4>Sustratos ideales</h4>
+            <ul>
+              <li>Tierra negra + perlita + fibra de coco.</li>
+              <li>Sustrato con arena volcánica (aireación).</li>
+              <li>Fibra de coco + compost vegetal.</li>
+              <li>Piedra pómez / tezontle para drenaje.</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- NUEVAS IMÁGENES -->
+        <div class="grid two-col" style="margin-top:18px">
+          <div class="img-slot card">
+            <!-- # img/plantas1.png → plantas tipo Sedum, suculentas, especies resistentes -->
+            <img src="img/plantas1.png" alt="Plantas 1">
+          </div>
+
+          <div class="img-slot card">
+            <!-- # img/plantas2.png → sustratos (perlita, fibra de coco, piedra pómez) -->
+            <img src="img/plantas2.png" alt="Sustratos 2">
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <footer class="footer">CEDES Don Bosco — Plantas y sustratos</footer>
+  </div>
+
+  <script>
+    window.addEventListener('load', ()=> {
+      document.querySelectorAll('.fade').forEach((el,i)=> 
+        setTimeout(()=> el.classList.add('in'), 80 + i*60));
+    });
+  </script>
+</body>
+</html>
